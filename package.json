@@ -1,0 +1,15 @@
+{
+	"name": "@rixthetyrunt/baseh",
+	"version": "1.0.0",
+	"description": "a base-64 alternative which makes encoded data look like some GOOFY held down h (and friends) down a keyboard a bunch.",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/RixInGithub/basehjs.git"
+	},
+	"license": "AGPL-3.0",
+	"type": "commonjs",
+	"main": "baseh.js",
+	"publishConfig": {
+		"access": "public"
+	}
+}
